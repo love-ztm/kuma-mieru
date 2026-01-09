@@ -1,4 +1,5 @@
 import '@/styles/globals.css';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { clsx } from 'clsx';
 import type { Metadata, Viewport } from 'next';
 
@@ -67,6 +68,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             <Toaster position="top-center" richColors />
           </div>
         </Providers>
+        <SpeedInsights />
       </body>
     </html>
   );
